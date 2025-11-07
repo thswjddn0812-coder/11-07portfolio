@@ -1,0 +1,27 @@
+/* swiperCustom.css */
+
+/* 기본 네비게이션 버튼 스타일 */
+.swiper-button-prev,
+.swiper-button-next {
+  border-radius: 999px;
+  color: red; /* 버튼 색 */
+  font-weight: bold;
+  transition: all 0.3s ease;
+  z-index: 50; /* ✅ 중요: 다른 요소 위로 올리기 */
+}
+
+/* hover 시 효과 */
+.swiper-button-prev:hover,
+.swiper-button-next:hover {
+  color: #38bdf8; /* 하늘색 강조 */
+  transform: scale(1.2);
+}
+
+/* 위치 보정 (필요할 때) */
+.swiper-button-prev {
+  left: 0px !important;
+}
+
+.swiper-button-next {
+  right: 20px !important;
+}
